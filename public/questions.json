@@ -1,0 +1,108 @@
+[
+  {
+    "question": "In JavaScript, you pass function arguments by ____?",
+    "answers": [
+      {
+        "correct": false,
+        "value": "type"
+      },
+      {
+        "correct": true,
+        "value": "value"
+      },
+      {
+        "correct": false,
+        "value": "function"
+      },
+      {
+        "correct": false,
+        "value": "string"
+      }
+    ]
+  },
+  {
+    "question": "What does the following return: <code>console.log(['0','10','222','334'][2])</code>",
+    "answers": [
+      {
+        "correct": false,
+        "value": "null"
+      },
+      {
+        "correct": true,
+        "value": "222"
+      },
+      {
+        "correct": false,
+        "value": "undefined"
+      },
+      {
+        "correct": false,
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "question": "<code>console.log('1' + 1)</code> will output?",
+    "answers": [
+      {
+        "correct": false,
+        "value": "2"
+      },
+      {
+        "correct": true,
+        "value": "11"
+      },
+      {
+        "correct": false,
+        "value": "null"
+      },
+      {
+        "correct": false,
+        "value": "1 + 1"
+      }
+    ]
+  },
+
+  {
+    "question": "How would you get the position of 'Duck' in the array: <code>const animals = ['Dog', 'Cat', 'Pig', 'Duck', 'Bear'];</code>",
+    "answers": [
+      {
+        "correct": false,
+        "value": "animals[3]"
+      },
+      {
+        "correct": false,
+        "value": "animals.3"
+      },
+      {
+        "correct": true,
+        "value": "animals.indexOf('Duck')"
+      },
+      {
+        "correct": false,
+        "value": "animals.indexOf('3')"
+      }
+    ]
+  },
+  {
+    "question": "How would you sort the array <code>const nums = [20, 3, 10, 12, 8];</code> from smallest to largest?",
+    "answers": [
+      {
+        "correct": false,
+        "value": "sort.nums((a, b) => b - a)"
+      },
+      {
+        "correct": false,
+        "value": "sort.nums((a, b) => a - b)"
+      },
+      {
+        "correct": false,
+        "value": "nums.sort((a, b) => b - a)"
+      },
+      {
+        "correct": true,
+        "value": "nums.sort((a, b) => a - b)"
+      }
+    ]
+  }
+]
